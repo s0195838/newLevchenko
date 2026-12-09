@@ -1,0 +1,10 @@
+C:\Users\Ryzen\Desktop\PI31-2_Golodkova_saltsoy\PI31-2_Golodkova_saltsoy\bin\Debug\PI31_Pavlov_Arsenchik.exe.config
+C:\Users\Ryzen\Desktop\PI31-2_Golodkova_saltsoy\PI31-2_Golodkova_saltsoy\bin\Debug\PI31_Pavlov_Arsenchik.exe
+C:\Users\Ryzen\Desktop\PI31-2_Golodkova_saltsoy\PI31-2_Golodkova_saltsoy\bin\Debug\PI31_Pavlov_Arsenchik.pdb
+C:\Users\Ryzen\Desktop\PI31-2_Golodkova_saltsoy\PI31-2_Golodkova_saltsoy\obj\Debug\PI_31_Pavlov_arsenchik.csproj.AssemblyReference.cache
+C:\Users\Ryzen\Desktop\PI31-2_Golodkova_saltsoy\PI31-2_Golodkova_saltsoy\obj\Debug\PI_31_Pavlolv_arsenchik.FormMain.resources
+C:\Users\Ryzen\Desktop\PI31-2_Golodkova_saltsoy\PI31-2_Golodkova_saltsoy\obj\Debug\PI31_Pavlov_Arsenchik.Properties.Resources.resources
+C:\Users\Ryzen\Desktop\PI31-2_Golodkova_saltsoy\PI31-2_Golodkova_saltsoy\obj\Debug\PI_31_Pavlov_arsenchik.csproj.GenerateResource.cache
+C:\Users\Ryzen\Desktop\PI31-2_Golodkova_saltsoy\PI31-2_Golodkova_saltsoy\obj\Debug\PI_31_Pavlov_arsenchik.csproj.CoreCompileInputs.cache
+C:\Users\Ryzen\Desktop\PI31-2_Golodkova_saltsoy\PI31-2_Golodkova_saltsoy\obj\Debug\PI31_Pavlov_Arsenchik.exe
+C:\Users\Ryzen\Desktop\PI31-2_Golodkova_saltsoy\PI31-2_Golodkova_saltsoy\obj\Debug\PI31_Pavlov_Arsenchik.pdb
